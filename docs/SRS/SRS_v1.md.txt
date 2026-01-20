@@ -1,0 +1,11 @@
+RF1: El sistema permitirá registrar ingresos diarios con categoría y monto.
+
+RF2: El sistema permitirá registrar gastos asociados a categorías (Comida, Transporte, Vivienda).
+
+RF3: El sistema debe calcular el saldo actual (Total Ingresos - Total Gastos).
+
+RF4: El sistema permitirá visualizar un resumen mensual de movimientos.
+
+RNF1: La interfaz debe ser intuitiva y cargar en menos de 2 segundos.
+
+RNF2: Los datos deben almacenarse de forma persistente (LocalStorage o SQLite).
